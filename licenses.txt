@@ -18,3 +18,5 @@ example_device_id_017|2033-12-12
 example_device_id_018|2033-12-01
 example_device_id_019|2033-12-12
 example_device_id_020|2033-12-01
+example_device_id_021|2033-12-01
+example_device_id_022|2033-12-12
